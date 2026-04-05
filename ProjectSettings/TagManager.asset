@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - EnemyBullet
+  - Border
+  - Boss
+  - BossBullet
+  - SceneManager
+  - SpawnPoint
+  - Obstacle
+  - HPpart
+  - Event
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Boss
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4165515725
+    locked: 0
+  - name: Enemy
+    uniqueID: 3915820785
+    locked: 0
+  - name: Player
+    uniqueID: 4288998609
+    locked: 0
+  - name: Border
+    uniqueID: 3861444449
+    locked: 0
+  - name: Boss
+    uniqueID: 4014044645
+    locked: 0
+  - name: Obstacle
+    uniqueID: 1682200811
+    locked: 0
+  - name: EnemyBullet
+    uniqueID: 3365265825
+    locked: 0
+  - name: BossEmenyBullet
+    uniqueID: 2476287017
+    locked: 0
+  - name: Sprite
+    uniqueID: 2352739979
+    locked: 0
+  - name: Particle
+    uniqueID: 3447574479
+    locked: 0
+  - name: UI
+    uniqueID: 2613667445
+    locked: 0
